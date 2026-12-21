@@ -68,7 +68,7 @@ The speed-up comes from Eirenaeus deciding how much the model should think on ea
 | Setup | Solved | Time per problem | Total |
 |---|---|---|---|
 | Bonsai 2 alone | 154/164 | 59.5 s | 163 min |
-| Eirenaeus v3 on Bonsai 2 ([whitepaper](https://github.com/Jc-asastu/eirenaeus-whitepaper)) | 156/164 | 30.6 s | 84 min |
+| Eirenaeus v1 on Bonsai 2 ([whitepaper](https://github.com/Jc-asastu/eirenaeus-whitepaper)) | 156/164 | 30.6 s | 84 min |
 | **Eirenaeus 2.0 on Bonsai 2.5** | **152/164** | **13.0 s** | **36 min** |
 
 Eirenaeus 2.0 is 4.6x faster than Bonsai 2 alone. Same machine, same harness, same 164 problems.
