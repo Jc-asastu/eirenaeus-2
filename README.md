@@ -61,7 +61,7 @@ HumanEval+, all 164 problems, temperature 0, same problems and same engine for b
 
 The one-problem difference is noise. Each side solved some problems the other missed (7 against 6), and the paired McNemar test gives p = 1.0: no real difference in quality.
 
-The speed-up comes from Eirenaeus deciding how much the model should think on each request. On easy problems it does not let the model think at full budget.
+The speed-up comes mostly from the context Eirenaeus puts in front of the model (its SOUL, a short text about who it is and how it works), which makes it reach the answer sooner. On this benchmark every problem got the full thinking budget. Without the SOUL the gain drops from 2.1x to 1.4x.
 
 ## Earlier version, for reference
 
